@@ -335,7 +335,7 @@
             },
             {
               "length": 1,
-              "name": "Reserved",
+              "name": "Joran solution (0 receiver fix, 1 INS aided, 2 INS not aided)",
               "type": "UInt8"
             },
             {
@@ -728,7 +728,7 @@
             },
             {
               "length": 1,
-              "name": "Reserved",
+              "name": "Joran solution (0 receiver fix, 1 INS aided, 2 INS not aided)",
               "type": "UInt8"
             },
             {
@@ -1122,7 +1122,7 @@
             },
             {
               "length": 1,
-              "name": "Reserved",
+              "name": "Joran solution (0 receiver fix, 1 INS aided, 2 INS not aided)",
               "type": "UInt8"
             },
             {
@@ -1515,7 +1515,7 @@
             },
             {
               "length": 1,
-              "name": "Reserved",
+              "name": "Joran solution (0 receiver fix, 1 INS aided, 2 INS not aided)",
               "type": "UInt8"
             },
             {
@@ -1909,7 +1909,7 @@
             },
             {
               "length": 1,
-              "name": "Reserved",
+              "name": "Joran solution (0 receiver fix, 1 INS aided, 2 INS not aided)",
               "type": "UInt8"
             },
             {
@@ -2302,7 +2302,7 @@
             },
             {
               "length": 1,
-              "name": "Reserved",
+              "name": "Joran solution (0 receiver fix, 1 INS aided, 2 INS not aided)",
               "type": "UInt8"
             },
             {
