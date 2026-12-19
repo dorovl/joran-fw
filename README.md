@@ -5,6 +5,6 @@ the ST BLE Sensor app (its firmware catalog points here). Binaries only: this re
 
 | File | Version | Date | SHA-256 |
 |---|---|---|---|
-| Joran_0.2.0_MKBOXPRO_RevAB.bin | 0.2.0 | 2026-12-13 | 21931a14fbfc49bd0cbaf3f93a566f08b08769d22b79fbc676852e30347e15cf |
+| Joran_0.2.0_MKBOXPRO_RevAB.bin | 0.2.0 | 2026-12-19 | d32e8a414212c3c3b5738e802fb47f5ee7ba8d4eb1cf24078f8783d27635a746 |
 
 Copyright (c) 2026 flysys.ch. All rights reserved.
